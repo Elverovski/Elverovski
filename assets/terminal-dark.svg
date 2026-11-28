@@ -32,7 +32,17 @@
 <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".3s" begin="3.665s" fill="freeze"/><text x="50" y="300" fill="#8b949e">building:</text><text x="158" y="300" fill="#e6edf3">Savygo, a financial-literacy app</text></g>
 <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".3s" begin="3.765s" fill="freeze"/><text x="50" y="327" fill="#8b949e">coding:</text><text x="158" y="327" fill="#e6edf3">4+ years</text></g>
 <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".3s" begin="3.865s" fill="freeze"/><text x="50" y="354" fill="#8b949e">speaks:</text><text x="158" y="354" fill="#e6edf3">Spanish · French · English</text></g>
-<g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".3s" begin="3.965s" fill="freeze"/><text x="50" y="381" fill="#8b949e">listening:</text><text x="158" y="381" fill="#e6edf3">Kasane Teto</text><text x="266" y="381" fill="#22c55e">♪<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="1.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.4;1" dur="1.2s" repeatCount="indefinite"/></text></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".3s" begin="3.965s" fill="freeze"/><text x="50" y="381" fill="#8b949e">listening:</text><text x="158" y="381" fill="#e6edf3">Kasane Teto</text><rect x="275" y="378" width="3" height="4" rx="1" fill="#22c55e">
+  <animate attributeName="height" values="4;13;6;11;4" dur="1.1s" repeatCount="indefinite"/>
+  <animate attributeName="y" values="378;369;376;371;378" dur="1.1s" repeatCount="indefinite"/></rect><rect x="280" y="373" width="3" height="9" rx="1" fill="#22c55e">
+  <animate attributeName="height" values="9;4;14;7;9" dur="0.9s" repeatCount="indefinite"/>
+  <animate attributeName="y" values="373;378;368;375;373" dur="0.9s" repeatCount="indefinite"/></rect><rect x="285" y="376" width="3" height="6" rx="1" fill="#22c55e">
+  <animate attributeName="height" values="6;12;5;14;6" dur="1.3s" repeatCount="indefinite"/>
+  <animate attributeName="y" values="376;370;377;368;376" dur="1.3s" repeatCount="indefinite"/></rect><rect x="290" y="370" width="3" height="12" rx="1" fill="#22c55e">
+  <animate attributeName="height" values="12;6;10;4;12" dur="1s" repeatCount="indefinite"/>
+  <animate attributeName="y" values="370;376;372;378;370" dur="1s" repeatCount="indefinite"/></rect><rect x="295" y="377" width="3" height="5" rx="1" fill="#22c55e">
+  <animate attributeName="height" values="5;10;13;6;5" dur="1.2s" repeatCount="indefinite"/>
+  <animate attributeName="y" values="377;372;369;376;377" dur="1.2s" repeatCount="indefinite"/></rect></g>
 <text x="32" y="408" fill="#8b949e" opacity="0">~ $<set attributeName="opacity" to="1" begin="4.565s" fill="freeze"/></text>
 <clipPath id="c2"><rect x="68" y="393" height="24" width="0"><animate attributeName="width" values="0;9;18;27;36;45;54;63;72;81;90;99;108;117;126;135;144" keyTimes="0;0.05882;0.11765;0.17647;0.23529;0.29412;0.35294;0.41176;0.47059;0.52941;0.58824;0.64706;0.70588;0.76471;0.82353;0.88235;0.94118" dur="0.935s" begin="4.565s" calcMode="discrete" fill="freeze"/></rect></clipPath>
 <text x="68" y="408" fill="#e6edf3" font-weight="600" textLength="144" lengthAdjust="spacing" clip-path="url(#c2)">ls ~/side-quests</text>

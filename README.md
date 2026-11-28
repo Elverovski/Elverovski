@@ -61,6 +61,10 @@
 </picture>
 
 <p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/savygo-dark.svg"><img alt="Now building: Savygo, a REST API for a gamified financial-literacy app with quests, lessons, badges and secure sign-in. Java 21, Spring Boot, Supabase, Flyway, JWT." src="assets/savygo-light.svg" width="98.5%"></picture>
+</p>
+
+<p align="center">
   <a href="https://github.com/Elverovski/Artify"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-artify-dark.svg"><img alt="Artify: hackathon WebAR museum" src="assets/card-artify-light.svg" width="49%"></picture></a>
   <a href="https://github.com/Elverovski/System-Scolaire"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-systeme-scolaire-dark.svg"><img alt="Système Scolaire: JavaFX school management app" src="assets/card-systeme-scolaire-light.svg" width="49%"></picture></a>
   <a href="https://github.com/Elverovski/projet_box"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-box-fight-arena-dark.svg"><img alt="Box Fight Arena: Raspberry Pi robot fight" src="assets/card-box-fight-arena-light.svg" width="49%"></picture></a>
@@ -87,6 +91,11 @@
 </picture>
 
 <br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/boot-dark.svg">
+  <img alt="ElverOS 1.0: a retro start-up screen with a smiling version of the elverovski.com logo." src="assets/boot-light.svg" width="100%">
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">

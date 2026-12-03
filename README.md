@@ -65,11 +65,11 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/Elverovski/ProjetFullStack-Backend"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-assetra-dark.svg"><img alt="Assetra: finance platform for beginners, Spring Boot and React" src="assets/card-assetra-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/Elverovski/Scolaris"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-scolaris-dark.svg"><img alt="Scolaris: JavaFX desktop app to manage courses, teachers and students" src="assets/card-scolaris-light.svg" width="49%"></picture></a>
   <a href="https://github.com/Elverovski/Artify"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-artify-dark.svg"><img alt="Artify: hackathon WebAR museum" src="assets/card-artify-light.svg" width="49%"></picture></a>
-  <a href="https://github.com/Elverovski/System-Scolaire"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-systeme-scolaire-dark.svg"><img alt="Système Scolaire: JavaFX school management app" src="assets/card-systeme-scolaire-light.svg" width="49%"></picture></a>
-  <a href="https://github.com/Elverovski/projet_box"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-box-fight-arena-dark.svg"><img alt="Box Fight Arena: Raspberry Pi robot fight" src="assets/card-box-fight-arena-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/Elverovski/Kings-And-Pigs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-kings-and-pigs-dark.svg"><img alt="Kings and Pigs: 2D dungeon platformer made with Unity" src="assets/card-kings-and-pigs-light.svg" width="49%"></picture></a>
   <a href="https://github.com/Elverovski/Dancing-MikuRobot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-dancing-miku-robot-dark.svg"><img alt="Dancing Miku Robot: Raspberry Pi dancing robot" src="assets/card-dancing-miku-robot-light.svg" width="49%"></picture></a>
-  <a href="https://github.com/Elverovski/portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-portfolio-dark.svg"><img alt="Portfolio: Angular and Tailwind personal site" src="assets/card-portfolio-light.svg" width="49%"></picture></a>
   <a href="https://elverovski.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-more-dark.svg"><img alt="More projects on elverovski.com" src="assets/card-more-light.svg" width="49%"></picture></a>
 </p>
 
@@ -83,19 +83,14 @@
   <img alt="GitHub stats: contributions, streaks, public repos and most used languages" src="https://raw.githubusercontent.com/Elverovski/Elverovski/output/stats-light.svg" width="100%">
 </picture>
 
-<br><br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Elverovski/Elverovski/output/snake-dark.svg">
-  <img alt="Animated snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/Elverovski/Elverovski/output/snake-light.svg" width="100%">
-</picture>
-
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/boot-dark.svg">
-  <img alt="ElverOS 1.0: a retro start-up screen with a smiling version of the elverovski.com logo." src="assets/boot-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Elverovski/Elverovski/output/track-dark.svg">
+  <img alt="A year in commits: my contribution calendar played as an audio track, one bar per week" src="https://raw.githubusercontent.com/Elverovski/Elverovski/output/track-light.svg" width="100%">
 </picture>
+
+<br><br><br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
